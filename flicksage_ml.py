@@ -1,4 +1,4 @@
-"""Chapter 5 - CineMatch end-to-end ML pipeline. Baseline first, always."""
+"""Chapter 5 - FlickSage end-to-end ML pipeline. Baseline first, always."""
 import argparse, io, urllib.request, zipfile
 import numpy as np
 import pandas as pd
